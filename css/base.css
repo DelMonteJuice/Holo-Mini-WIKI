@@ -1,0 +1,124 @@
+/* Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+body
+{
+    margin: 0;
+    height:100%;
+    font-family: Josefin Sans;
+    color: black;
+    line-height: 1.6;
+}
+
+header
+{
+    display: flex;
+    align-items: center;
+    font-family:Josefin Sans;
+    border-color:#2acaff;
+    border-bottom-style: solid;
+    background-color: white;
+}
+
+img
+{
+    display: flex;
+    width: 150px;
+    height:auto;
+}
+
+header h1
+{
+
+    font-family:Poppins;
+    color:black;
+    font-size: 200%;
+
+}
+
+nav
+{
+    margin-top: -5px;
+    margin-left:auto;
+    padding: 15px;
+    display:flex;
+}
+
+nav ul
+{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a
+{
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+    font-family:Josefin Sans;
+}
+
+nav a:hover
+{
+    color:#128eb7;
+}
+
+main
+{
+    display: flex;
+    justify-content: center;
+}
+
+section
+{
+    font-family:Josefin Sans;
+}
+
+footer
+{
+    display: grid;
+    background-color: white(227, 20, 20);
+    justify-content: center;
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+li
+{
+    font-size: 100%;
+    transition: 0.3s, 1 ease-out;
+}
+
+li:hover
+{
+    transform:scale(1.05);
+}
+
+/* Class */
+
+/* Responsive UI */
+@media (max-width: 600px)
+{
+    header
+    {
+        flex-direction: column;
+        padding: 20px
+    }
+
+    nav ul
+    {
+        margin-top: 10px;
+    }
+
+    main
+    {
+        margin: 15px;
+        padding: 20px;
+    }
+}

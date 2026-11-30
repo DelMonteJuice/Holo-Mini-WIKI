@@ -1,0 +1,489 @@
+/* Elements */
+table
+{
+    text-align:left;
+    width:auto;
+}
+
+table th
+{
+    text-align: center;
+    width:30%;
+}
+a
+{
+    color:black;
+    text-decoration: none;
+}
+/* Classes */
+.main
+{
+    /* background-color:bisque; */
+    margin-top: 10px;
+    margin-left:auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    width:80vw;
+    height: max-content;
+    border-style:solid;
+    border-width: 3px;
+    border-color:#2acaff;
+}
+
+.img
+{
+    display:flex;
+    /* background-color: red; */
+    width:50vw;
+    min-height:auto;
+}
+
+.imglimit
+{
+    margin:auto;
+    min-width: 500px;
+    max-width: 550px;
+    height:max-content;
+}
+
+.imgsize
+{
+    width:100%;
+    height: auto;
+}
+
+.top
+{
+    display:flex;
+    /* background-color:cadetblue; */
+    height:max-content;
+    width:100%;
+    height:auto;
+    border-bottom-style:solid;
+    border-color:#2acaff;
+    border-width: 3px;
+}
+
+.details
+{
+    /* background-color:grey; */
+    width:50vw;
+}
+
+
+.bio
+{
+    text-align: center;
+}
+
+.back
+{
+    border-style: solid;
+    border-width: 3px;
+    border-color:#2acaff;;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom:auto;
+    margin-right:auto;
+    margin-left:auto;
+    width:300px;
+    height: auto;
+    text-decoration: none;
+    transition:0 .3s
+}
+
+.back:hover
+{
+    transform:scale(1.01);
+}
+
+/* ID */
+#calli
+{
+    color:#B5063E;
+}
+#callih
+{
+    background-color:#B5063E;
+}
+
+#kiara
+{
+    color:#DC3907;
+}
+
+#kiarah
+{
+    background-color:#DC3907;
+}
+
+#ina
+{
+    color:#3F3E69
+}
+
+#inah
+{
+    background-color:#3F3E69;
+}
+
+#gura
+{
+    color:#5588FF;
+}
+#gurah
+{
+    background-color:#5588FF;
+}
+
+#ame
+{
+    color:#F8DB92;
+}
+
+#ameh
+{
+    background-color:#F8DB92;
+}
+
+#sana
+{
+    color:#fede4a;
+}
+
+#sanah
+{
+    background-color: #fede4a;
+}
+
+#fauna
+{
+    color:#a4e5cf;
+}
+
+#faunah
+{
+    background-color: #a4e5cf;
+}
+
+#kronii
+{
+    color: #2221AA;
+}
+
+#kroniih
+{
+    background-color:#2221AA;
+}
+
+#mumei
+{
+    color:#CCA495;
+}
+
+#mumeih
+{
+    background-color:#CCA495;
+}
+
+#bae
+{
+    color: #EE2222;
+}
+
+#baeh
+{
+    background-color:#EE2222;
+}
+
+#shiori
+{
+    color:#C288F7;
+
+}
+
+#shiorih
+{
+    background-color:#C288F7;
+
+}
+
+#biboo
+{
+    color:#8674FF;
+}
+
+#bibooh
+{
+    background-color:#8674FF;
+}
+
+#nerissa
+{
+    color: #3950EE;
+}
+
+#nerissah
+{
+    background-color:#3950EE;
+}
+
+#fuwawa
+{
+    color:#80C2F8;
+}
+
+#fuwawah
+{
+    background-color:#80C2F8;
+}
+
+#mococo
+{
+    color:#F79BC2
+}
+
+#mococoh
+{
+    background-color:#F79BC2;
+}
+
+#sora
+{
+    color:#6878FF;
+}
+
+#sorah
+{
+    background-color:#6878FF;
+}
+
+#roboco
+{
+    color: #FF6187;
+}
+
+#robocoh
+{
+    background-color:#FF6187;
+}
+
+#suisei
+{
+    color: #75C0FF;
+}
+
+#suiseih
+{
+    background-color:#75C0FF;
+}
+
+#miko
+{
+    color:#FF909E;
+}
+
+#mikoh
+{
+    background-color:#FF909E;
+}
+
+#azki
+{
+    color:#F081A3;
+}
+
+#azkih
+{
+    background-color:#F081A3;
+}
+
+#mel
+{
+    color:#FDD531;
+}
+
+#melh
+{
+    background-color: #FDD531;
+}
+
+#aki
+{
+    color:#ABE64D;
+}
+
+#akih
+{
+    background-color:#ABE64D;
+}
+
+#fubuki
+{
+    color:#93D5F2;
+}
+
+#fubukih
+{
+    background-color:#93D5F2
+}
+
+#matsuri
+{
+    color:#FFCB30;	    
+}
+
+#matsurih
+{
+    background-color:#FFCB30	
+}
+
+#haato
+{
+    color:#E5395B;
+}
+
+#haatoh
+{
+    background-color:#E5395B;
+}
+
+#aqua
+{
+    color:#404b83;
+}
+
+#aquah
+{
+    background-color:#404b83;
+}
+
+#shion
+{
+    color:#BF57ED;
+}
+
+#shionh
+{
+    background-color:#BF57ED;
+}
+
+#ayame
+{
+    color:  #DD305B;
+}
+
+#ayameh
+{
+    background-color:#DD305B;
+}
+
+#choco
+{
+    color: #FF5487;
+}
+
+#chocoh
+{
+    background-color:#FF5487;
+}
+
+#subaru
+{
+    color: #E5CE00;
+}
+
+#subaruh
+{
+    background-color: #E5CE00;
+}
+
+#risu
+{
+    color:#FFAAAA;
+}
+
+#risuh
+{
+    background-color:#FFAAAA;
+}
+
+#moona
+{
+    color: #AA83FF;
+}
+
+#moonah
+{
+    background-color:#AA83FF;
+}
+
+#iofi
+{
+    color:#9CDF36;
+}
+
+#iofih
+{
+    background-color:#9CDF36;
+}
+
+#ollie
+{
+    color:#C40041;
+}
+
+#ollieh
+{
+    background-color:#C40041
+}
+
+#anya
+{
+    color:#F3BF41;
+}
+
+#anyah
+{
+    background-color:#F3BF41
+}
+
+#reine
+{
+    color:#004DC2;
+}
+
+#reineh
+{
+    background-color:#004DC2;
+}
+
+#zeta
+{
+    color:#97A1AE;
+}
+
+#zetah
+{ 
+    background-color:#97A1AE;
+}
+
+#kaela
+{
+    color: #DC2528;
+}
+
+#kaelah
+{
+    background-color:#DC2528;
+}
+
+#kobo
+{
+    color:#CDEDFC;
+}
+
+#koboh
+{
+    background-color:#CDEDFC;
+}

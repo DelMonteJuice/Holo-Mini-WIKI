@@ -1,0 +1,160 @@
+/* Elements */
+body
+{
+    
+    background-image:url("../assets/backgrounds/HololiveBG.jpeg");
+    background-repeat:no-repeat;
+    background-position:auto;
+    background-size:contain;
+
+}
+
+footer p
+{
+    text-align: center;
+    font-family:Josefin Sans;
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+/* Classes */
+
+.welcome
+{
+    border-style: solid;
+    border-color:#2acaff;
+    border-width: 5px;
+    width:500px;
+    height:auto;
+    text-align:center;
+}
+
+.welcome h1
+{
+    color:#204ae2;
+    font-size: 80px;
+    margin: auto
+}
+
+.boxbut
+{
+    display: flex;
+    font-size:200%;
+    min-height:86vh;
+}
+
+.button
+{
+    margin-top: 330px;
+    margin-bottom:auto;
+    margin-left:auto;
+    margin-right: auto;
+    text-align: center;
+    width:200px;
+    height: auto;
+    border-color:#2acaff;
+    border-style: solid;
+    border-width: 4px;
+    transition: 0.3s;
+    background-color:aliceblue;
+}
+
+.button:hover
+{
+    background-color:#2acaff;
+    transform:scale(1.05);
+}
+
+.container1
+{
+    justify-content: center;
+    margin-top: 80px;
+    /*background-color:brown;*/
+    height: auto;
+    display: flex;
+}
+
+.border
+{
+    background-image:url("../assets/backgrounds/ContainerBG.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: top;
+    height: 50vh;
+    border-bottom-style:solid;
+    border-color: black;
+    border-width: 30px;
+}
+
+.box
+{
+    min-height: 390px;
+    font-family:Josefin Sans;
+    background-color:white;
+    display:flex;
+    float: none;
+    overflow:hidden;
+    border-bottom-style: solid;
+    border-width:5px;
+    border-color:#2acaff;
+}
+
+.content2
+{
+    max-width: 600px;
+    margin-top: 40px;
+    margin-left:auto;
+    margin-bottom: 40px;
+    margin-right: 50px;
+    /*background-color: white;*/
+    text-align: justify;
+    font-size: 20px;
+}
+
+.box1
+{
+    min-height: 390px;
+    font-family: Josefin Sans;
+    background-color:white;  
+    display:flex;
+    float: none;
+    overflow:hidden;
+    height: auto;
+    border-bottom-style: solid;
+    border-width:5px;
+    border-color:#2acaff;
+}
+
+.boximg
+{
+    background-color:aqua;
+    display: flex;
+    height: 410px;
+    width:auto;
+}
+
+.boximg1
+{
+    background-color:aqua;
+    display: flex;
+    height: 410px;
+    width:auto;
+}
+
+.content3
+{
+    max-width: 600px;
+    margin-top: 40px;
+    margin-right:auto;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    /*background-color: white;*/
+    text-align: justify;
+    font-size: 20px;
+    
+}
+
